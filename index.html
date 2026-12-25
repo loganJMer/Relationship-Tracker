@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#575757">
+    
+    <title>Relationship Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main>
+
+        <section id="login-page" hidden>
+
+            <h1>RT</h1>
+
+            <form id="login-form">
+
+                <label for="login-email">Email</label>
+                <input
+                    type="email"
+                    id="login-email"
+                    required
+                >
+
+                <label for="login-password">Password</label>
+                <input
+                    type="password"
+                    id="login-password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+
+                <p id="login-error"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Home Page -->
+
+        <section id="home-page">
+
+            <h1>RT</h1>
+
+            <p>What would you like to do?</p>
+
+            <button id="add-button" type="button">
+                Add Something
+            </button>
+
+            <button id="view-button" type="button">
+                View / Edit
+            </button>
+
+        </section>
+
+
+        <!-- Add Page -->
+
+        <section id="add-page" hidden>
+
+
+            <h1>Add Something</h1>
+
+            <p>What would you like to add?</p>
+
+
+            <!-- Entertainment -->
+
+            <div class="category-group">
+
+                <h2>Entertainment</h2>
+
+                <button type="button" data-category="movie">
+                    Movie
+                </button>
+
+                <button type="button" data-category="tv_show">
+                    TV Show
+                </button>
+
+                <button type="button" data-category="board_game">
+                    Board Game
+                </button>
+
+                <button type="button" data-category="video_game">
+                    Video Game
+                </button>
+
+                <button type="button" data-category="show">
+                    Show (Concert, Play, etc.)
+                </button>
+
+                <button type="button" data-category="sports">
+                    Sports
+                </button>
+            </div>
+
+
+            <!-- Activities -->
+
+            <div class="category-group">
+
+                <h2>Activities</h2>
+
+                <button type="button" data-category="date">
+                    Date
+                </button>
+
+                <button type="button" data-category="hangout">
+                    Hangout
+                </button>
+
+                <button type="button" data-category="drive">
+                    Drive
+                </button>
+
+                <button type="button" data-category="shopping">
+                    Shopping
+                </button>
+
+            </div>
+
+
+            <!-- Food and Drink -->
+
+            <div class="category-group">
+
+                <h2>Food and Drink</h2>
+
+                <button type="button" data-category="meal">
+                    Meal
+                </button>
+
+                <button type="button" data-category="coffee">
+                    Coffee
+                </button>
+
+                <button type="button" data-category="grocery">
+                    Grocery Shopping
+                </button>
+
+            </div>
+
+
+            <!-- Other -->
+
+            <div class="category-group">
+
+                <h2>Other</h2>
+
+                <button type="button" data-category="gift">
+                    Gift
+                </button>
+
+                <button type="button" data-category="other">
+                    Something Else
+                </button>
+
+            </div>
+
+            <button class="back-button" data-target="home-page" type="button">
+                Back
+            </button>
+
+        </section>
+
+
+        <!-- View Page -->
+
+        <section id="view-page" hidden>
+
+            <h1>View / Edit</h1>
+
+            <div id="view-controls">
+
+                <label for="category-filter">
+                    Filter by Category
+                </label>
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                </select>
+
+            </div>
+
+            <div id="entries-container">
+
+            </div>
+
+            <button class="back-button" data-target="home-page" type="button">
+                Back
+            </button>
+        </section>
+
+
+        <!-- Entry Form Page -->
+
+        <section id="entry-page" hidden>
+
+            <h1 id="entry-title"></h1>
+
+            <form id="entry-form">
+
+                <div id="entry-fields">
+
+                </div>
+
+                <button type="submit">
+                    Save Entry
+                </button>
+
+            </form>
+
+            <button id="entry-back-button"
+                    class="back-button"
+                    data-target="add-page">
+                Back
+            </button>
+
+        </section>
+
+    </main>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
